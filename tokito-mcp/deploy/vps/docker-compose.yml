@@ -29,6 +29,11 @@ services:
       TOKITO_MCP_ADDR: 0.0.0.0:8090
       TOKITO_MCP_CACHE: ${TOKITO_MCP_CACHE:-2048}
       RUST_LOG: ${RUST_LOG:-tokito_mcp_server=info,tower_http=info}
+      # Exposure knobs (v0.1.1+). Empty = server defaults (loopback-only host
+      # allowlist, no CORS, 256 sessions). Set in .env for public deployments.
+      TOKITO_MCP_ALLOWED_HOSTS: ${TOKITO_MCP_ALLOWED_HOSTS:-}
+      TOKITO_MCP_ALLOWED_ORIGINS: ${TOKITO_MCP_ALLOWED_ORIGINS:-}
+      TOKITO_MCP_MAX_SESSIONS: ${TOKITO_MCP_MAX_SESSIONS:-256}
     # Loopback publish for on-box smoke tests (curl http://127.0.0.1:8090/v1/health).
     # NOT public — the AWS security group never needs 8090 opened; TLS ingress is
     # handled by Caddy (A) or cloudflared (B) reaching the container over the
