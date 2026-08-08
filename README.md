@@ -1,7 +1,7 @@
 # tokito-infra (private)
 
 Private home for tokito deployment/infrastructure config that should not live in
-the public code repos. Kept out of `VtronTokito/tokito` and `VtronTokito/tokito-mcp`
+the public code repos. Kept out of `TokitoAI/tokito` and `TokitoAI/tokito-mcp`
 (both public).
 
 ## Contents

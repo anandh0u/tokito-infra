@@ -22,7 +22,7 @@ name: tokito-mcp
 
 services:
   tokito-mcp:
-    image: ghcr.io/vtrontokito/tokito-mcp:${TOKITO_MCP_VERSION:-latest}
+    image: ghcr.io/tokitoai/tokito-mcp:${TOKITO_MCP_VERSION:-latest}
     restart: unless-stopped
     # The server binds 0.0.0.0:8090 inside the container (image default).
     environment:
